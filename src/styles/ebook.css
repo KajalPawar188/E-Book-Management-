@@ -1,0 +1,167 @@
+body {
+  background-color: #f7f7f8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+}
+
+.top-accent-bar {
+  height: 10px;
+  background-color: #303f9f;
+}
+
+.bg-custom {
+  background-color: #303f9f;
+}
+
+.navbar .nav-item .nav-link {
+  color: rgba(255, 255, 255, 0.95);
+  padding: 0.45rem 0.9rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar .nav-item:hover .nav-link,
+.navbar .nav-item .nav-link.active-nav {
+  background-color: #ffffff;
+  color: #303f9f !important;
+  border-radius: 15px;
+}
+
+.back-img {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.35)),
+    url("/img/b1img.jpeg");
+  height: 50vh;
+  min-height: 300px;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 2rem;
+}
+
+.hero-title {
+  background: rgba(255, 255, 255, 0.88);
+  padding: 0.75rem 1.75rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.crd-ho {
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.crd-ho:hover {
+  background-color: #fcf7f7;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.book-card .card-body p {
+  color: brown;
+  font-size: 18px;
+  margin-bottom: 0.35rem;
+}
+
+.book-card .card-body .p1 {
+  color: #1d4ed8;
+  font-weight: 600;
+  margin-top: 0.75rem;
+}
+
+.book-card .card-body .p2 {
+  color: #7c2d12;
+  font-size: 16px;
+}
+
+.book-cover-img {
+  width: 200px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 0.75rem;
+}
+
+.admin-card-link {
+  text-decoration: none !important;
+  color: #111827 !important;
+  display: block;
+}
+
+.admin-card-link:hover {
+  text-decoration: none !important;
+  color: #111827 !important;
+}
+
+.admin-dash-card:hover {
+  background-color: #f2f7f7;
+}
+
+#toast {
+  min-width: 280px;
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  padding: 12px 22px;
+  color: #fff;
+  text-align: center;
+  z-index: 2000;
+  font-size: 16px;
+  border-radius: 6px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  animation: fadeInToast 0.25s ease;
+}
+
+@keyframes fadeInToast {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 30px;
+    opacity: 1;
+  }
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-dialog-custom {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
